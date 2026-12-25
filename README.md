@@ -61,10 +61,14 @@ A full-stack e-commerce application featuring product management, user authentic
 ### 🤖 CodeSage AI
 An AI-powered developer assistant built using Next.js, NestJS, PostgreSQL, Prisma, and Groq.
 
-🔗 **GitHub:** https://github.com/OmBaisane/CodeSage-AI
+🔗 **GitHub:** https://github.com/OmBaisane/CodeSage-AI  
+🌍 **Live App:** https://code-sage-ai-psi.vercel.app/
 
 ### ⚡ PokeDev AI
 An AI-powered developer companion combining intelligent assistance with an engaging, gamified experience.
+
+🔗 **GitHub:** https://github.com/OmBaisane/PokeDev-AI  
+🌍 **Live App:** https://poke-dev-ai.vercel.app/
 
 🔗 **GitHub:** https://github.com/OmBaisane/PokeDev-AI
 
