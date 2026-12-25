@@ -70,8 +70,6 @@ An AI-powered developer companion combining intelligent assistance with an engag
 🔗 **GitHub:** https://github.com/OmBaisane/PokeDev-AI  
 🌍 **Live App:** https://poke-dev-ai.vercel.app/
 
-🔗 **GitHub:** https://github.com/OmBaisane/PokeDev-AI
-
 ## 💼 Client Project
 
 ### 👔 Shiv Fashion Store
